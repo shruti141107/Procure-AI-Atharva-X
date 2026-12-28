@@ -1,0 +1,17 @@
+[project]
+name = "procureai-backend"
+version = "1.0.0"
+description = "ProcureAI — Intelligent Procurement & Vendor Management for Rolling Stock Manufacturing"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

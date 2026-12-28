@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0B2545;
+  --color-navy-deep: #081B33;
+  --color-industrial: #103B66;
+  --color-secondary-blue: #185A9D;
+  --color-steel: #476582;
+  --color-signal-orange: #E87522;
+  --color-signal-green: #16805B;
+  --color-warning-amber: #D97706;
+  --color-critical-red: #C33535;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-heading: var(--font-ibm-plex-sans), "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg: #F3F6F9;
+  --card: #FFFFFF;
+  --card-subtle: #F8FAFC;
+  --border: #DCE3EB;
+  --border-strong: #C4CFD9;
+  --text-primary: #14263B;
+  --text-secondary: #64748B;
+  --sidebar-bg: #0B2545;
+  --sidebar-hover: #103B66;
+  --topbar-bg: #FFFFFF;
+  --navy: #0B2545;
+  --industrial-blue: #103B66;
+  --signal-orange: #E87522;
+  --signal-green: #16805B;
+  --warning-amber: #D97706;
+  --critical-red: #C33535;
+}
+
+.dark {
+  --bg: #071426;
+  --card: #0D2038;
+  --card-subtle: #102846;
+  --border: #1E3A5C;
+  --border-strong: #2A4C76;
+  --text-primary: #EEF3F8;
+  --text-secondary: #94A8BF;
+  --sidebar-bg: #050F1E;
+  --sidebar-hover: #0E2544;
+  --topbar-bg: #0B1B30;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-ibm-plex-sans), "IBM Plex Sans", system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle engineering blueprint grid background */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.blueprint-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(16, 59, 102, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 59, 102, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Crisp custom scrollbars for enterprise tables */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8C4D0;
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #274468;
+}
+
+/* Print / Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.surface-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(11, 37, 69, 0.03);
+}
+
+.engineering-label {
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--card-subtle);
+  color: var(--text-primary);
+}
