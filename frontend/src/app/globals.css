@@ -10,9 +10,9 @@
   --color-signal-green: #16805B;
   --color-warning-amber: #D97706;
   --color-critical-red: #C33535;
-  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
-  --font-heading: var(--font-ibm-plex-sans), "IBM Plex Sans", system-ui, sans-serif;
-  --font-mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-heading: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 :root {
@@ -55,17 +55,17 @@ html,
 body {
   background: var(--bg);
   color: var(--text-primary);
-  font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
 h1, h2, h3, h4, .font-heading {
-  font-family: var(--font-ibm-plex-sans), "IBM Plex Sans", system-ui, sans-serif;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
 }
 
 .font-mono-tech {
-  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
 }
 
@@ -120,7 +120,7 @@ h1, h2, h3, h4, .font-heading {
 }
 
 .engineering-label {
-  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-family: "IBM Plex Mono", monospace;
   font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
